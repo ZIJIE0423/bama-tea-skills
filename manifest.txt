@@ -1,0 +1,15 @@
+README.md
+SKILL.md
+SYSTEM_PROMPT.md
+examples/conversations.md
+examples/events.sample.json
+examples/host_integration_prompt.md
+manifest.json
+references/brewing_rules.json
+references/language_bridge.md
+references/persona_model.json
+references/portability_contract.md
+references/tea_catalog.json
+references/tool_adapter_guide.md
+scripts/tea_master_engine.py
+scripts/validate_skill.py

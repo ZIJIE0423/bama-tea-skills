@@ -1,0 +1,212 @@
+{
+  "version": "1.1.0",
+  "source": "八马门店培训材料 + 门店访谈 20260813 + First Sip Demo 单品规则 20260814",
+  "source_priority": "P0",
+  "brewing_steps": [
+    {
+      "no": 1,
+      "name": "白鹤沐浴",
+      "action": "温杯洁具"
+    },
+    {
+      "no": 2,
+      "name": "乌龙入宫",
+      "action": "投茶"
+    },
+    {
+      "no": 3,
+      "name": "悬壶高冲",
+      "action": "注水"
+    },
+    {
+      "no": 4,
+      "name": "春风拂面",
+      "action": "刮沫（有明显浮沫时，可选）"
+    },
+    {
+      "no": 5,
+      "name": "祥龙行雨",
+      "action": "达到时间后出汤"
+    },
+    {
+      "no": 6,
+      "name": "凤凰点头",
+      "action": "均匀分茶"
+    },
+    {
+      "no": 7,
+      "name": "赏色闻香",
+      "action": "观色闻香"
+    },
+    {
+      "no": 8,
+      "name": "品啜甘露",
+      "action": "品饮"
+    }
+  ],
+  "single_tea_rules": {
+    "赛珍珠11111": {
+      "category": "乌龙茶",
+      "subcategory": "铁观音",
+      "method": "3123",
+      "steeps": {
+        "1": 30,
+        "2": 10,
+        "3": 20,
+        "4": 30
+      },
+      "temperature": 95,
+      "status": "field_confirmed",
+      "note": "3123 为标准起点，不代表所有顾客照搬；后续根据反馈单变量调整"
+    },
+    "牛一12800大红袍": {
+      "category": "乌龙茶",
+      "subcategory": "武夷岩茶",
+      "method": "5512",
+      "steeps": {
+        "1": 5,
+        "2": 5,
+        "3": 10,
+        "4": 20
+      },
+      "temperature": 100,
+      "status": "needs_bama_expert_confirmation",
+      "note": "5512 为 Demo 基线；具体牛一12800大红袍 SKU 是否统一使用该泡法，正式上线前需八马茶艺师确认。第5泡后按状态动态调整，约7–9泡仅作当前 Demo 参考。"
+    },
+    "2010年白牡丹老白茶": {
+      "category": "白茶",
+      "subcategory": "老白茶",
+      "temperature": 100,
+      "tea_water_ratio": "1:30",
+      "rinse": "即冲即倒",
+      "forms": {
+        "loose_tea": {
+          "label": "散茶",
+          "steeps": {
+            "1": 10,
+            "2": 10,
+            "3": 10,
+            "4": 15,
+            "5": 20
+          }
+        },
+        "compressed_tea": {
+          "label": "紧压茶",
+          "steeps": {
+            "1": 30,
+            "2": 10,
+            "3": 10,
+            "4": 15,
+            "5": 20
+          }
+        }
+      },
+      "after_steep_5": "后段递增；明显变淡时进入煮茶支线",
+      "status": "needs_bama_expert_confirmation",
+      "note": "Demo 已区分散茶/紧压两条路径；本次2010老白茶具体SKU及官方产品级泡法仍需八马确认。开发时必须先区分茶样形态。"
+    }
+  },
+  "category_defaults": {
+    "绿茶": {
+      "temp_min": 80,
+      "temp_max": 85,
+      "teaware": [
+        "玻璃",
+        "瓷器"
+      ],
+      "status": "field_confirmed"
+    },
+    "黄茶": {
+      "temp_min": 80,
+      "temp_max": 85,
+      "teaware": [
+        "玻璃",
+        "瓷器"
+      ],
+      "status": "field_confirmed"
+    },
+    "白茶": {
+      "temp_min": 85,
+      "temp_max": 100,
+      "teaware": [
+        "瓷器",
+        "陶器"
+      ],
+      "status": "field_confirmed"
+    },
+    "乌龙茶": {
+      "temp_min": 100,
+      "temp_max": 100,
+      "teaware": [
+        "瓷器",
+        "陶器",
+        "紫砂"
+      ],
+      "status": "field_confirmed"
+    },
+    "红茶": {
+      "temp_min": 85,
+      "temp_max": 95,
+      "teaware": [
+        "玻璃",
+        "瓷器"
+      ],
+      "status": "field_confirmed"
+    },
+    "黑茶": {
+      "temp_min": 100,
+      "temp_max": 100,
+      "teaware": [
+        "瓷器",
+        "陶器",
+        "紫砂"
+      ],
+      "status": "field_confirmed"
+    },
+    "其他": {
+      "temp_min": 100,
+      "temp_max": 100,
+      "teaware": [
+        "玻璃",
+        "瓷器"
+      ],
+      "status": "field_confirmed"
+    }
+  },
+  "adjustment_rules": {
+    "淡": {
+      "action": "延长时间",
+      "reason": "滋味释放不足"
+    },
+    "苦": {
+      "action": "提前出汤",
+      "reason": "萃取偏重"
+    },
+    "涩": {
+      "action": "提前出汤",
+      "reason": "萃取偏重"
+    },
+    "刮嘴": {
+      "action": "提前出汤",
+      "reason": "接近涩感/收敛感，萃取偏重"
+    },
+    "浓": {
+      "action": "缩短时间",
+      "reason": "萃取偏重"
+    },
+    "后段淡": {
+      "action": "延长时间",
+      "reason": "让后段滋味重新出来"
+    }
+  },
+  "variable_priority": [
+    "冲泡时间",
+    "水温",
+    "醒茶",
+    "器具",
+    "泡法"
+  ],
+  "adjust_step_seconds": 5,
+  "note": "三款演示茶均有 Demo 规则；赛珍珠3123现场确认度最高。牛一12800与2010白牡丹老白茶规则保留 Demo 可用值，但必须向调用方暴露 review status。±5秒调整步长仍需专家校准。",
+  "adjust_step_review_status": "needs_expert_calibration"
+}

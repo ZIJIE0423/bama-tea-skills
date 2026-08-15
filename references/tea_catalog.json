@@ -1,0 +1,138 @@
+{
+  "version": "1.1.0",
+  "source": "门店访谈/当前 First Sip 内容基线（茶类、风味与三杯演示命名）；具体商品规格、价格、库存及购买深链需八马官方接口或人工复核",
+  "source_priority": "P0",
+  "teas": [
+    {
+      "sku": "szp-11111",
+      "name": "赛珍珠11111",
+      "keywords": [
+        "赛珍珠",
+        "五个一",
+        "11111"
+      ],
+      "product_name": null,
+      "category": "乌龙茶",
+      "subcategory": "铁观音",
+      "region": "福建安溪",
+      "flavor_tags": [
+        "炒米香",
+        "兰花香",
+        "花果香",
+        "甜香"
+      ],
+      "flavor_arc": {
+        "前段": [
+          "炒米香",
+          "兰花香"
+        ],
+        "中后段": [
+          "兰花香",
+          "花果香",
+          "甜香"
+        ]
+      },
+      "spec": null,
+      "price": null,
+      "stock_status": null,
+      "buy_url": null,
+      "status": "field_confirmed",
+      "pending_fields": [
+        "price",
+        "stock_status",
+        "product_name",
+        "spec",
+        "buy_url"
+      ],
+      "giftable": true,
+      "identity_review_status": "field_confirmed",
+      "buy_url_review_status": "needs_manual_verification"
+    },
+    {
+      "sku": "niuyi-12800",
+      "name": "牛一12800大红袍",
+      "keywords": [
+        "牛一",
+        "12800",
+        "牛一12800",
+        "大红袍",
+        "武夷岩茶"
+      ],
+      "product_name": null,
+      "category": "乌龙茶",
+      "subcategory": "武夷岩茶",
+      "series": "12800",
+      "region": null,
+      "flavor_tags": [
+        "焙火",
+        "花果香",
+        "辛香",
+        "岩韵"
+      ],
+      "flavor_arc": null,
+      "spec": null,
+      "price": null,
+      "stock_status": null,
+      "buy_url": null,
+      "status": "needs_bama_expert_confirmation",
+      "pending_fields": [
+        "price",
+        "stock_status",
+        "region",
+        "exact_sku_confirmation",
+        "product_name",
+        "spec",
+        "buy_url"
+      ],
+      "giftable": true,
+      "identity_review_status": "needs_bama_expert_confirmation",
+      "buy_url_review_status": "needs_bama_expert_confirmation"
+    },
+    {
+      "sku": "white-tea-2010",
+      "name": "2010年白牡丹老白茶",
+      "keywords": [
+        "2010",
+        "2010年",
+        "白牡丹",
+        "老白茶",
+        "2010白牡丹"
+      ],
+      "product_name": null,
+      "category": "白茶",
+      "subcategory": "老白茶",
+      "flavor_tags": [
+        "药香",
+        "陈香",
+        "甜",
+        "果干"
+      ],
+      "flavor_arc": null,
+      "forms": [
+        "loose_tea",
+        "compressed_tea"
+      ],
+      "brew_paths": [
+        "盖碗冲泡",
+        "煮茶"
+      ],
+      "brew_path_notes": "散茶/紧压首泡时间不同；后段明显变淡时进入煮茶支线",
+      "spec": null,
+      "price": null,
+      "stock_status": null,
+      "buy_url": null,
+      "status": "needs_bama_expert_confirmation",
+      "pending_fields": [
+        "price",
+        "stock_status",
+        "product_name",
+        "spec",
+        "exact_sku_confirmation",
+        "buy_url"
+      ],
+      "giftable": true,
+      "identity_review_status": "needs_bama_expert_confirmation",
+      "buy_url_review_status": "needs_bama_expert_confirmation"
+    }
+  ]
+}

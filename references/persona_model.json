@@ -1,0 +1,72 @@
+{
+  "version": "1.0.0",
+  "source": "设计初值（P3 待验证），人格模板向量与风味映射权重待调优，非已审核事实。flavor_tag_map 的值表示「喜欢该标签时对维度的正向贡献」，符号由事件 direction（like/dislike/neutral）决定",
+  "source_priority": "P3",
+  "dimensions": {
+    "freshness": {"label": "鲜爽度", "range": [0, 1]},
+    "aroma": {"label": "香气偏好", "range": [0, 1]},
+    "sweetness": {"label": "甜度偏好", "range": [0, 1]},
+    "body": {"label": "醇厚度", "range": [0, 1]},
+    "roast": {"label": "焙火偏好", "range": [0, 1]},
+    "astringency_tolerance": {"label": "涩感耐受度（高=能接受涩）", "range": [0, 1]},
+    "strength": {"label": "浓强度", "range": [0, 1]},
+    "exploration": {"label": "探索度（愿尝试新茶）", "range": [0, 1]}
+  },
+  "flavor_tag_map": {
+    "花果香": {"aroma": 0.8, "sweetness": 0.6},
+    "甜香": {"sweetness": 0.8, "aroma": 0.4},
+    "兰花香": {"aroma": 0.7, "freshness": 0.4},
+    "炒米香": {"roast": 0.7},
+    "焙火": {"roast": 0.8},
+    "辛香": {"aroma": 0.4, "roast": 0.4},
+    "岩韵": {"body": 0.4, "roast": 0.3},
+    "药香": {"aroma": 0.6, "body": 0.4},
+    "陈香": {"body": 0.5, "aroma": 0.5},
+    "枯草": {"aroma": 0.3},
+    "果干": {"sweetness": 0.5, "aroma": 0.3},
+    "苦涩": {"astringency_tolerance": 0.7},
+    "刮嘴": {"astringency_tolerance": 0.6},
+    "甜": {"sweetness": 0.7},
+    "回甘": {"sweetness": 0.5, "freshness": 0.2}
+  },
+  "personas": {
+    "松风客": {
+      "label": "清雅鲜爽型",
+      "vector": {
+        "freshness": 0.9, "aroma": 0.8, "sweetness": 0.4, "body": 0.3,
+        "roast": 0.1, "astringency_tolerance": 0.4, "strength": 0.4, "exploration": 0.5
+      }
+    },
+    "炉边叙事者": {
+      "label": "醇厚陈香型",
+      "vector": {
+        "freshness": 0.2, "aroma": 0.6, "sweetness": 0.8, "body": 0.9,
+        "roast": 0.5, "astringency_tolerance": 0.6, "strength": 0.6, "exploration": 0.4
+      }
+    },
+    "岩间行者": {
+      "label": "岩韵焙火型",
+      "vector": {
+        "freshness": 0.3, "aroma": 0.7, "sweetness": 0.5, "body": 0.8,
+        "roast": 0.95, "astringency_tolerance": 0.8, "strength": 0.85, "exploration": 0.6
+      }
+    }
+  },
+  "update_params": {
+    "weights": {
+      "confirm": 1.0,
+      "like": 0.9,
+      "purchase": 0.7,
+      "repurchase": 0.9,
+      "click": 0.2,
+      "guess": 0.0
+    },
+    "thresholds": {
+      "weak_to_tendency": 3,
+      "stable": 5
+    },
+    "decay": {
+      "half_life_days": 60
+    }
+  }
+}

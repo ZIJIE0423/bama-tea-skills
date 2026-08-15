@@ -1,0 +1,28 @@
+{
+  "name": "八马茶艺师",
+  "slug": "bama-tea-master",
+  "version": "1.0.0",
+  "type": "portable-agent-skill",
+  "entrypoint": "SKILL.md",
+  "fallback_prompt": "SYSTEM_PROMPT.md",
+  "language": "zh-CN",
+  "requires": [],
+  "optional_capabilities": [
+    "vision",
+    "python",
+    "persistent_memory",
+    "timer",
+    "web_or_commerce",
+    "map_or_local_search",
+    "booking_action"
+  ],
+  "data_files": [
+    "references/tea_catalog.json",
+    "references/brewing_rules.json",
+    "references/persona_model.json"
+  ],
+  "privacy": {
+    "persistent_taste_memory_requires_user_consent": true,
+    "store_minimum_necessary_data": true
+  }
+}

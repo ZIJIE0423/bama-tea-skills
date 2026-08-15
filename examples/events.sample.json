@@ -1,0 +1,29 @@
+[
+  {
+    "source": "confirm",
+    "dimension": "兰花香",
+    "direction": "like",
+    "intensity": 0.8,
+    "semantic_confidence": 0.95,
+    "user_phrase": "这个花香我挺喜欢的",
+    "recorded_at": "2026-08-13T10:00:00+00:00"
+  },
+  {
+    "source": "confirm",
+    "dimension": "刮嘴",
+    "direction": "dislike",
+    "intensity": 0.75,
+    "semantic_confidence": 0.9,
+    "user_phrase": "有一点刮嘴",
+    "recorded_at": "2026-08-14T10:00:00+00:00"
+  },
+  {
+    "source": "like",
+    "dimension": "甜",
+    "direction": "like",
+    "intensity": 0.8,
+    "semantic_confidence": 0.9,
+    "user_phrase": "我喜欢后面回甜的感觉",
+    "recorded_at": "2026-08-15T10:00:00+00:00"
+  }
+]
